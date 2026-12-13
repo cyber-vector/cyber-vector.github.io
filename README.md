@@ -1,4 +1,4 @@
-# C9_VECTOR — Muhammad Umer's cybersecurity portfolio
+# CYBER_VECTOR — Muhammad Umer's cybersecurity portfolio
 
 A premium, 3D, GitHub-synchronized portfolio built with plain HTML, CSS and
 JavaScript (plus Three.js and GSAP, loaded from local files — no build step).
@@ -153,9 +153,7 @@ This is entirely optional — leave `WHATSAPP_ENABLED=false` and nothing WhatsAp
 - **Vercel:** `vercel --prod` from inside `portfolio/`, or connect the repo
   with output directory `portfolio`.
 
-After deploying, replace every `YOUR-DOMAIN` placeholder in `index.html`
-(canonical link, Open Graph/Twitter tags) and in `robots.txt` / `sitemap.xml`
-with your real domain.
+The canonical URL, Open Graph/Twitter URLs, `robots.txt` sitemap reference and `sitemap.xml` already use `https://cyber-vector.github.io/`. If you later move to a custom domain, update all of those URLs together.
 
 **Backend (only if you want Mode B / webhooks / WhatsApp):** any Node.js host
 works (Render, Railway, Fly.io, a small VPS, etc.). Deploy the `server/`
