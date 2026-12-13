@@ -1,5 +1,5 @@
 /* =====================================================================
-   C9_VECTOR portfolio — configuration
+   CYBER_VECTOR portfolio — configuration
    ---------------------------------------------------------------------
    This file is PUBLIC. Never put tokens, secrets or passwords here.
    Secrets (GitHub token, webhook secret, WhatsApp token) belong in the
