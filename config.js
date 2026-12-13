@@ -32,7 +32,7 @@ const CONFIG = {
     github:    "https://github.com/cyber-vector",
     linktree:  "https://linktr.ee/cyber_vector",
     whatsapp:  "",             // e.g. "https://wa.me/92XXXXXXXXXX"
-    instagram: "",
+    instagram: "https://www.instagram.com/cyber.vector1/",
     discord:   "",
     tryhackme: ""
   },
