@@ -8,7 +8,7 @@
 const CONFIG = {
   /* ---------- Identity ---------- */
   portfolioName: "Muhammad Umer",
-  handle: "C9_VECTOR",
+  handle: "cyber_vector",
   githubUsername: "cyber-vector",
   githubUrl: "https://github.com/cyber-vector",
   linktreeUrl: "https://linktr.ee/cyber_vector",
